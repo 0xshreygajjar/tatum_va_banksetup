@@ -1,0 +1,6 @@
+/node_modules
+.next
+.env
+Security_Audit_Report.md
+Bank_Tatum_Integration_Architecture.md
+Technical_Implementation_Proposal.md
