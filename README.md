@@ -35,8 +35,6 @@ A bank wants to let customers buy, hold, send, and receive cryptocurrency throug
 | Deliverable | Description |
 |-------------|-------------|
 | **Architecture Document** | Full system design: wallet management, deposits, withdrawals, webhooks, security, compliance |
-| **Security Audit Report** | 38 findings (8 critical, 12 high), chained attack scenarios, remediation roadmap |
-| **Project Proposal** | Budget ($2.4M), team (12 people), 38-week timeline, risk analysis, go-live strategy |
 | **Backend API** | Express.js server integrating with Tatum's REST API for all crypto operations |
 | **Frontend** | Next.js app with dashboard, portfolio, send, receive, withdraw, transactions, and admin pages |
 | **Shared Types** | TypeScript interfaces shared between frontend and backend |
@@ -329,6 +327,4 @@ More chains (Solana, Polygon, Tron) can be added by extending `packages/shared/s
 
 ---
 
-## License
 
-Proprietary - Bank Internal Use Only
